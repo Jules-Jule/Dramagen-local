@@ -1,0 +1,24 @@
+{
+  "api_base": "http://127.0.0.1:8129/v1",
+  "api_key": "YOUR_LOCAL_API_KEY_HERE",
+  "timeout_sec": 300,
+  "max_repairs_per_act": 2,
+  "models": {
+    "ingest": "lu/Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q4_K_M",
+    "brief": "lu/Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q4_K_M",
+    "plan": "lu/Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q4_K_M",
+    "write": "lu/llm-jp-4.1-8b-thinking-Q4_K_M",
+    "qa": "lu/Qwen3.5-9B.Q5_K_M",
+    "revise": "lu/llm-jp-4.1-8b-thinking-Q4_K_M",
+    "state": "lu/Qwen3.5-9B.Q5_K_M"
+  },
+  "temperature": {
+    "ingest": 0.35,
+    "brief": 0.7,
+    "plan": 0.6,
+    "write": 0.75,
+    "qa": 0.15,
+    "revise": 0.45,
+    "state": 0.1
+  }
+}

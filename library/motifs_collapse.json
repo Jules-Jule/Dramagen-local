@@ -1,0 +1,109 @@
+[
+  {
+    "motif_key": "three_stage_villain_collapse",
+    "core_genre": "sukatto",
+    "sub_niche": "general",
+    "pattern": "Chối tội/vu ngược -> Đe dọa côn đồ lộ bản chất -> Quỳ xin tha thứ giả tạo trước khi bị pháp lý/cấp trên xử lý.",
+    "artistic_intent": "Tối đa hóa cảm giác công lý trọn vẹn cho người nghe.",
+    "id": "moti_0001",
+    "source_count": 1,
+    "usage_count": 0,
+    "last_used_at": ""
+  },
+  {
+    "motif_key": "chaos_to_order_transition",
+    "core_genre": "naresome_kando",
+    "sub_niche": "family_bond",
+    "pattern": "暴走した行動が自然に収束し、新たな関係性が成立する過程",
+    "artistic_intent": "読者のストレスを段階的に解放する設計",
+    "id": "moti_0002",
+    "source_count": 1,
+    "usage_count": 0,
+    "last_used_at": "",
+    "created_at": "2026-12-30T15:38:14"
+  },
+  {
+    "motif_key": "mystery_attraction",
+    "core_genre": "naresome_kando",
+    "sub_niche": "family_bond",
+    "pattern": "家柄と惹かれ合いの謎を、歴史の偶然として静かに閉じる末路",
+    "artistic_intent": "読者のストレスを段階的に解放するカタルシス設計",
+    "id": "moti_0003",
+    "source_count": 1,
+    "usage_count": 0,
+    "last_used_at": "",
+    "created_at": "2026-12-30T15:58:00"
+  },
+  {
+    "motif_key": "exposed_villain_consequence",
+    "core_genre": "naresome_kando",
+    "sub_niche": "office_power",
+    "pattern": "隠されていた計画が周囲（同僚）に露見し、主人公の社会的立場が揺らぐ瞬間",
+    "artistic_intent": "読者のストレスを解放し、スカッと感を演出するための緊張緩和",
+    "id": "moti_0004",
+    "source_count": 1,
+    "usage_count": 0,
+    "last_used_at": "",
+    "created_at": "2026-12-30T16:18:59"
+  },
+  {
+    "motif_key": "facade_dissolution",
+    "core_genre": "sukatto",
+    "sub_niche": "office_power",
+    "pattern": "悪役が新年の祝賀会や集まりで、偽りの笑顔が崩れ落ちる瞬間",
+    "artistic_intent": "聴者のストレスを段階的に解放するカタルシス設計",
+    "id": "moti_0005",
+    "source_count": 1,
+    "usage_count": 0,
+    "last_used_at": "",
+    "created_at": "2026-12-30T16:21:19"
+  },
+  {
+    "motif_key": "arrogant_antagonist_downfall",
+    "core_genre": "sukatto",
+    "sub_niche": "office_power",
+    "pattern": "無邪気な自慢 → 周囲の冷遇 → 社会的孤立 → 自主退職",
+    "artistic_intent": "読者のストレスを段階的に解放するカタルシス設計",
+    "id": "moti_0006",
+    "source_count": 1,
+    "usage_count": 0,
+    "last_used_at": "",
+    "created_at": "2026-12-30T16:23:17"
+  },
+  {
+    "motif_key": "financial_cliff_fall",
+    "core_genre": "sukatto",
+    "sub_niche": "divorce_affair",
+    "pattern": "専業主婦が住居と収入を同時に失い、夜間労働へと追い込まれる末路",
+    "artistic_intent": "悪役の傲慢さが現実の厳しさに打ち砕かれるカタルシスを提供する",
+    "id": "moti_0007",
+    "source_count": 1,
+    "usage_count": 0,
+    "last_used_at": "",
+    "created_at": "2026-12-30T16:24:04"
+  },
+  {
+    "motif_key": "affair_partners_downfall",
+    "core_genre": "sukatto",
+    "sub_niche": "divorce_affair",
+    "pattern": "職場での噂・患者からの不信→退職→慰謝料請求という段階的末路",
+    "artistic_intent": "読者のストレスを段階的に解放するカタルシス設計",
+    "id": "moti_0008",
+    "source_count": 1,
+    "usage_count": 0,
+    "last_used_at": "",
+    "created_at": "2026-12-30T16:24:54"
+  },
+  {
+    "motif_key": "villain_isolation_spiral",
+    "core_genre": "sukatto",
+    "sub_niche": "divorce_affair",
+    "pattern": "経済的破綻 → 社会的孤立 → 親族からの絶縁 → 精神的空虚の段階的崩壊",
+    "artistic_intent": "読者のストレスを段階的に解放し、悪役の末路にカタルシスを生む",
+    "id": "moti_0009",
+    "source_count": 1,
+    "usage_count": 0,
+    "last_used_at": "",
+    "created_at": "2026-12-30T16:25:43"
+  }
+]
