@@ -225,6 +225,10 @@ class IngestPipeline:
 
             stem_dir = self.cache_dir / re.sub(r'[<>:"/\\|?*]+', "_", path.stem)[:48]
             for u in units:
+                if u["char_count"] < 800:
+                    print(f"  [Skip Short] Part {u['part_index']:02d} ({u['char_count']} chữ < 800): bỏ qua file quá ngắn/thông báo.")
+                    summary["skipped"] += 1
+                    continue
                 u_hash = self._unit_hash(u["text"])
                 if not force and u_hash in manifest["units"]:
                     print(f"  [Skip] Part {u['part_index']:02d} (hash={u_hash}) đã có trong kho.")
